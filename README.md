@@ -24,7 +24,7 @@ python -m coverage report -m
 
 ## Evidências disponíveis
 
-- [`tests/test_service.py`](tests/test_service.py): 37 testes automatizados.
+- [`02_PUBLICAR_TESTES_NO_GITHUB/tests/test_service.py`](02_PUBLICAR_TESTES_NO_GITHUB/tests/test_service.py): 37 testes automatizados.
 - [`evidencias/verificacao_final_unittest_2026-11-22.log`](evidencias/verificacao_final_unittest_2026-11-22.log): registro de execução local, 37 testes aprovados em 22/11/2026.
 - [`evidencias/verificacao_final_cobertura_2026-11-22.txt`](evidencias/verificacao_final_cobertura_2026-11-22.txt): cobertura local de linhas de 92%.
 - [`evidencias/verificacao_final_benchmark_2026-11-22.json`](evidencias/verificacao_final_benchmark_2026-11-22.json): medições locais de requisições `GET`.

@@ -1,0 +1,42 @@
+test_33_health_local (test_service.TesteHTTP.test_33_health_local) ... ok
+test_34_http_criacao (test_service.TesteHTTP.test_34_http_criacao) ... ok
+test_35_http_pedido_alheio (test_service.TesteHTTP.test_35_http_pedido_alheio) ... ok
+test_36_http_metricas_protegidas (test_service.TesteHTTP.test_36_http_metricas_protegidas) ... ok
+test_37_http_opcao_consentimento (test_service.TesteHTTP.test_37_http_opcao_consentimento) ... ok
+test_01_criar_app (test_service.TestePedidos.test_01_criar_app) ... ok
+test_02_canal_web (test_service.TestePedidos.test_02_canal_web) ... ok
+test_03_canal_totem (test_service.TestePedidos.test_03_canal_totem) ... ok
+test_04_canal_pickup (test_service.TestePedidos.test_04_canal_pickup) ... ok
+test_05_balcao_autorizado (test_service.TestePedidos.test_05_balcao_autorizado) ... ok
+test_06_quantidade_zero (test_service.TestePedidos.test_06_quantidade_zero) ... ok
+test_07_quantidade_nao_inteira (test_service.TestePedidos.test_07_quantidade_nao_inteira) ... ok
+test_08_produto_invalido (test_service.TestePedidos.test_08_produto_invalido) ... ok
+test_09_unidade_invalida (test_service.TestePedidos.test_09_unidade_invalida) ... ok
+test_10_estoque_zero_u02 (test_service.TestePedidos.test_10_estoque_zero_u02) ... ok
+test_11_sem_sessao (test_service.TestePedidos.test_11_sem_sessao) ... ok
+test_12_cliente_acesso_negado (test_service.TestePedidos.test_12_cliente_acesso_negado) ... ok
+test_13_atendente_unitaria (test_service.TestePedidos.test_13_atendente_unitaria) ... ok
+test_14_aprovacao (test_service.TestePedidos.test_14_aprovacao) ... ok
+test_15_recusa_libera_estoque (test_service.TestePedidos.test_15_recusa_libera_estoque) ... ok
+test_16_timeout_nao_e_recusa (test_service.TestePedidos.test_16_timeout_nao_e_recusa) ... ok
+test_17_timeout_posterior_aprovacao (test_service.TestePedidos.test_17_timeout_posterior_aprovacao) ... ok
+test_18_callback_repetido_idempotente (test_service.TestePedidos.test_18_callback_repetido_idempotente) ... ok
+test_19_callback_contraditorio (test_service.TestePedidos.test_19_callback_contraditorio) ... ok
+test_20_cliente_nao_forja_pagamento (test_service.TestePedidos.test_20_cliente_nao_forja_pagamento) ... ok
+test_21_preparo_sem_confirmacao (test_service.TestePedidos.test_21_preparo_sem_confirmacao) ... ok
+test_22_transicoes_normais (test_service.TestePedidos.test_22_transicoes_normais) ... ok
+test_23_salto_de_estado (test_service.TestePedidos.test_23_salto_de_estado) ... ok
+test_24_marketing_padrao_negado (test_service.TestePedidos.test_24_marketing_padrao_negado) ... ok
+test_25_revogacao_marketing (test_service.TestePedidos.test_25_revogacao_marketing) ... ok
+test_26_repeticao_pedido_mesma_chave (test_service.TestePedidos.test_26_repeticao_pedido_mesma_chave) ... ok
+test_27_chave_conflitante (test_service.TestePedidos.test_27_chave_conflitante) ... ok
+test_28_rastreio_trace (test_service.TestePedidos.test_28_rastreio_trace) ... ok
+test_29_estoque_por_unidade (test_service.TestePedidos.test_29_estoque_por_unidade) ... ok
+test_30_metricas_protegidas (test_service.TestePedidos.test_30_metricas_protegidas) ... ok
+test_31_estoque_concorrente (test_service.TestePedidos.test_31_estoque_concorrente) ... ok
+test_32_pagamento_nega_reprocessamento (test_service.TestePedidos.test_32_pagamento_nega_reprocessamento) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.552s
+
+OK

@@ -1,0 +1,16 @@
+{
+  "natureza": "Medicao local de HTTP GET de um pedido com dados ficticios; NAO capacidade de 500 transacoes simultaneas de compra",
+  "execucao_utc": "2026-11-22T16:27:33.686881+00:00",
+  "host": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "url": "http://127.0.0.1:<porta_aleatoria>/orders/<pedido_ficticio>",
+  "total_requisicoes": 500,
+  "trabalhadores_concorrentes": 20,
+  "respostas_validas": 500,
+  "erros": 0,
+  "p50_ms": 5.552,
+  "p95_ms": 7.283,
+  "max_ms": 1057.372,
+  "tempo_total_s": 1.073,
+  "observacao": "Resultados de localhost, sem rede externa, sem interface grafica, sem persistencia duravel e sem carga comercial."
+}

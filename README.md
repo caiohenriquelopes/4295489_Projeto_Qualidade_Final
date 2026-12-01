@@ -4,7 +4,7 @@
 
 Este repositório disponibiliza **código-fonte, testes automatizados e evidências de execução** de um protótipo didático isolado da funcionalidade de realização e acompanhamento de pedidos do estudo de caso fictício **Raízes do Nordeste** (UNINTER, Trilha Qualidade de Software).
 
-**Não** representa o sistema real de uma rede de restaurantes, um produto homologado, uma aplicação pública em produção, testes de segurança independentes, nem o resultado de avaliação com usuários. O protótipo foi construído com assistência de IA. O estudante deve observar as regras de autoria e declaração de IA previstas no roteiro acadêmico.
+**Não** representa o sistema real de uma rede de restaurantes, um produto homologado, uma aplicação pública em produção, testes de segurança independentes, nem o resultado de avaliação com usuários.
 
 ## Executar os testes (Python 3.11+)
 
